@@ -32,7 +32,7 @@ features:
     link: /玩法/玩法总览
   - title: 红石指南
     icon: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>'
-    details: 刷怪塔、农场、假人怎么用，机器如何不卡服
+    details: 刷怪塔、农场、自动化怎么用，机器如何不卡服
     link: /玩法/红石指南
   - title: 建筑指南
     icon: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V9l7-5 7 5v12"/><path d="M10 21v-6h4v6"/></svg>'
