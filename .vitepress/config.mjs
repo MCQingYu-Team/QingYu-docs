@@ -189,8 +189,7 @@ export default withMermaid(
           items: [
             { text: '玩家守则', link: link('规则/清屿服务器玩家守则.md') },
             { text: '管理员条例', link: link('规则/清屿服务器管理员条例.md') },
-            { text: '地铁乘车管理条例', link: link('规则/清屿服务器地铁乘车管理条例.md') },
-          { text: '点歌台管理条例', link: link('规则/清屿服务器点歌台管理条例.md') },
+            { text: '其他方面管理条例', link: link('规则/清屿服务器其他方面管理条例.md') },
             { text: '玩家身份与治理条例', link: link('规则/清屿服务器玩家身份与治理条例.md') },
             { text: '七日阳光流程', link: link('规则/清屿服务器七日阳光流程.md') },
           ],
