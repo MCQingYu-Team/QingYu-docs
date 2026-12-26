@@ -193,7 +193,6 @@ export default withMermaid(
           { text: '点歌台管理条例', link: link('规则/清屿服务器点歌台管理条例.md') },
             { text: '玩家身份与治理条例', link: link('规则/清屿服务器玩家身份与治理条例.md') },
             { text: '七日阳光流程', link: link('规则/清屿服务器七日阳光流程.md') },
-            { text: '及官方群补充规则', link: link('规则/清屿服务器及官方群补充规则.md') },
           ],
         },
         {
