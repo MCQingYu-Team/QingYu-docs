@@ -191,6 +191,7 @@ export default withMermaid(
             { text: '管理员条例', link: link('规则/清屿服务器管理员条例.md') },
             { text: '其他方面管理条例（地铁/点歌）', link: link('规则/清屿服务器其他方面管理条例.md') },
             { text: '七日阳光流程', link: link('规则/清屿服务器七日阳光流程.md') },
+            { text: '协议模板', link: link('规则/清屿服务器协议模板.md') },
           ],
         },
         {
