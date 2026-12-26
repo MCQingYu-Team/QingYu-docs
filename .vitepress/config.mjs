@@ -227,7 +227,7 @@ export default withMermaid(
 
       footer: {
         message: '规则文档依据清屿服务器规则许可协议发布 · 修订须遵循七日阳光流程',
-        copyright: 'Copyright © 2026 清屿运营团队 · QQ 群 1102137231',
+        copyright: 'Copyright © 2026 清屿运营团队 · 审核群 1141565315',
       },
 
       search: {
